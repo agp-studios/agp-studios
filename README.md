@@ -37,6 +37,10 @@
 <a href="https://discord.com/invite/eGPRJwZ9na"><img src="https://img.shields.io/badge/AGP STUDIOS-5200ff?style=&logo=discord&logoColor=white" alt="AGP STUDIOS"></a>
 <a href="https://discord.gg/49w6WVWQPP"><img src="https://img.shields.io/badge/MUSIC ONLY-cda90d?style=&logo=discord&logoColor=white" alt="MUSIC ONLY"></a>
 
+## 🐦‍🔥 Main Repositories
+
+<a href="https://github.com/agp-studios/Frame-OS"><img src="https://img.shields.io/badge/Frame OS-121823?style=&logo=github&logoColor=8d81fe" alt="Frame OS"></a>
+
 ---
 
 <div align="center">
