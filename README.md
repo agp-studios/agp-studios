@@ -39,7 +39,7 @@
 
 ## 🐦‍🔥 Main Repositories
 
-<a href="https://github.com/agp-studios/Frame-OS"><img src="https://img.shields.io/badge/Frame OS-121823?style=&logo=github&logoColor=8d81fe" alt="Frame OS"></a>
+<a href="https://github.com/agp-studios/Frame-OS"><img src="https://img.shields.io/badge/Frame OS-121823?style=&logo=github&logoColor=8d81fe" alt="FrameOS"></a>
 
 ---
 
