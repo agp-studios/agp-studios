@@ -10,7 +10,7 @@
 
 ## 🌐 Official Website
 
-<a href="https://agp-studios.github.io/"><img src="https://img.shields.io/badge/AGP%20STUDIOS-Official%20Website-5200ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AGP STUDIOS Official Website"></a>
+<a href="https://agp-studios.github.io/"><img src="https://img.shields.io/badge/AGP%20STUDIOS-Official%20Website-5200ff?style=&logo=googlechrome&logoColor=white" alt="AGP STUDIOS Official Website"></a>
 
 ## 🎵 Music
 
