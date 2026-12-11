@@ -8,6 +8,10 @@
 
 ---
 
+## 🌐 Official Website
+
+<a href="https://agp-studios.github.io/"><img src="https://img.shields.io/badge/AGP%20STUDIOS-Official%20Website-5200ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AGP STUDIOS Official Website"></a>
+
 ## 🎵 Music
 
 <a href="https://www.youtube.com/@AGP_BHARAT_OFFICIAL"><img src="https://img.shields.io/badge/AGP BHARAT-ff0033?style=&logo=youtube&logoColor=white" alt="YouTube"></a>
